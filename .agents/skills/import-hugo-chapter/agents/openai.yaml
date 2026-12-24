@@ -1,0 +1,3 @@
+interface:
+  display_name: "Import Hugo Chapter"
+  short_description: "Convert Word manuscripts into illustrated Hugo chapters"
