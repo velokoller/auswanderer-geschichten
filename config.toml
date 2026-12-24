@@ -1,5 +1,5 @@
 baseURL = "https://auswanderer-geschichten.ch"
-languageCode = "de-ch"
+locale = "de-CH"
 title = "auswanderer-geschichten"
 theme = "koller"
 sectionPagesMenu = "menu"
