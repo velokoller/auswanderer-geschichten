@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Die Walliser Auswanderung ab der zweiten Hälfte des 19. Jhs. on auswanderer-geschichten</title>
-    <link>https://auswanderer-geschichten.ch/01-auswanderung/</link>
-    <description>Recent content in Die Walliser Auswanderung ab der zweiten Hälfte des 19. Jhs. on auswanderer-geschichten</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>de-ch</language><atom:link href="https://auswanderer-geschichten.ch/01-auswanderung/index.xml" rel="self" type="application/rss+xml" />
-  </channel>
+	<channel>
+		<title>Die Walliser Auswanderung ab der zweiten Hälfte des 19. Jhs. on auswanderer-geschichten</title>
+		<link>http://localhost:1313/01-auswanderung/</link>
+		<description>Recent content in Die Walliser Auswanderung ab der zweiten Hälfte des 19. Jhs. on auswanderer-geschichten</description>
+		<generator>Hugo</generator>
+		<language>de-CH</language>
+		
+		
+		
+		
+			<atom:link href="http://localhost:1313/01-auswanderung/index.xml" rel="self" type="application/rss+xml" />
+	</channel>
 </rss>
